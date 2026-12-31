@@ -43,9 +43,13 @@ I study Information Technology at the Islamic University of Madinah and graduate
 
 ## Also
 
-- **Medical portal (field training, 2026).** I designed the home page of a medical portal in Figma at the Deanship of Information Technology, Islamic University of Madinah (200 hours).
+- **Medical portal (field training, June to July 2026).** I designed the home page of a medical portal in Figma at the Deanship of Information Technology, Islamic University of Madinah (200 hours).
 - **Qararium (graduation project).** With a team of three, a tool that helps stadium planners test fixes for crowd problems before fans arrive.
 
 ## Skills
 
-User Experience (UX), User Interface Design, Usability, Information Architecture, Heuristic Evaluation, Design Systems, Figma
+User Experience (UX), User Interface Design, Usability, Information Architecture, User-centered Design, Competitive Analysis, Heuristic Evaluation, Interaction Design, Human-Computer Interaction, Design Systems, Figma
+
+## Languages
+
+Arabic (native) and English (professional working level)
